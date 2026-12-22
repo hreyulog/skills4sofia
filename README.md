@@ -101,3 +101,7 @@ The current app still loads its bundled snapshot. Publishing this repository doe
 Recent updates cover saved-login reuse, shopping without per-app call quotas, controller approval and manual takeover, file and original gallery photo delivery, and embedded-browser routing.
 
 WeChat guidance covers conversation replies, Moments drafts, informational sheets, Sofia window occlusion and final-step Send/Publish approval. Native Agent also loads the matching app Skill when opening its exact bundle.
+
+## License
+
+Original work in this repository is licensed under [MITNC-1.0](LICENSE) (MIT + NO CLAUDE). It permits commercial use, modification, and redistribution subject to its terms, including the exclusion of Anthropic and related parties defined in Section 2. Third-party materials retain their own licenses.
